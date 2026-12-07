@@ -382,8 +382,8 @@ importers:
         specifier: ^9.3.2
         version: 9.3.2
       ws:
-        specifier: ^8.19.0
-        version: 8.21.0
+        specifier: ^8.23.0
+        version: 8.23.0
       yauzl:
         specifier: ^3.3.1
         version: 3.3.1
@@ -1015,7 +1015,7 @@ importers:
         version: 10.1.2
       openai:
         specifier: ^6.7.0
-        version: 6.7.0(ws@8.21.0)(zod@3.25.76)
+        version: 6.7.0(ws@8.23.0)(zod@3.25.76)
       outdent:
         specifier: ^0.8.0
         version: 0.8.0
@@ -1117,7 +1117,7 @@ importers:
         version: 3.3.1
       openai:
         specifier: ^6.7.0
-        version: 6.7.0(ws@8.21.0)(zod@4.4.3)
+        version: 6.7.0(ws@8.23.0)(zod@4.4.3)
       vscode-languageserver-protocol:
         specifier: ^3.17.5
         version: 3.17.5
@@ -1997,8 +1997,8 @@ importers:
         specifier: npm:@typescript/typescript6@^6.0.2
         version: '@typescript/typescript6@6.0.2'
       ws:
-        specifier: ^8.19.0
-        version: 8.21.0
+        specifier: ^8.23.0
+        version: 8.23.0
 
   src/vs/sessions/test/e2e:
     devDependencies:
@@ -2222,8 +2222,8 @@ importers:
         specifier: ^8.2.1
         version: 8.2.1
       ws:
-        specifier: ^8.19.0
-        version: 8.21.0
+        specifier: ^8.23.0
+        version: 8.23.0
     devDependencies:
       '@playwright/test':
         specifier: ^1.61.1
@@ -12053,32 +12053,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.21.3:
-    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -14221,7 +14197,7 @@ snapshots:
   '@google/genai@1.30.0(@modelcontextprotocol/sdk@1.30.0(zod@3.25.76))':
     dependencies:
       google-auth-library: 10.9.1
-      ws: 8.21.0
+      ws: 8.23.0
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.30.0(zod@3.25.76)
     transitivePeerDependencies:
@@ -16259,7 +16235,7 @@ snapshots:
   '@vscode/hubrpc@0.0.2-15(zod@4.6.7)':
     dependencies:
       '@hpke/core': 1.9.0
-      ws: 8.21.3
+      ws: 8.23.0
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -16268,7 +16244,7 @@ snapshots:
   '@vscode/hubrpc@0.0.2-54(zod@4.4.3)':
     dependencies:
       '@hpke/core': 1.9.0
-      ws: 8.22.0
+      ws: 8.23.0
       zod: 4.4.3
     transitivePeerDependencies:
       - bufferutil
@@ -21131,14 +21107,14 @@ snapshots:
       is-inside-container: 1.0.0
       is-wsl: 3.1.0
 
-  openai@6.7.0(ws@8.21.0)(zod@3.25.76):
+  openai@6.7.0(ws@8.23.0)(zod@3.25.76):
     optionalDependencies:
-      ws: 8.21.0
+      ws: 8.23.0
       zod: 3.25.76
 
-  openai@6.7.0(ws@8.21.0)(zod@4.4.3):
+  openai@6.7.0(ws@8.23.0)(zod@4.4.3):
     optionalDependencies:
-      ws: 8.21.0
+      ws: 8.23.0
       zod: 4.4.3
 
   opentype.js@2.0.0: {}
@@ -23605,11 +23581,7 @@ snapshots:
 
   ws@7.5.11: {}
 
-  ws@8.21.0: {}
-
-  ws@8.21.3: {}
-
-  ws@8.22.0: {}
+  ws@8.23.0: {}
 
   xml-name-validator@5.0.0: {}
 
